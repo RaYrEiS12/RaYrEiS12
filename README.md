@@ -26,14 +26,16 @@ Em redes, estudo **TCP/IP, DNS, DHCP e planejamento de topologias**.
 
 | Projeto | O que apresenta | Tecnologias |
 | --- | --- | --- |
+| **ReConecta** | Sistema web que acompanha eletrônicos usados da coleta à doação, venda ou reciclagem. Inclui login, acesso por ponto de coleta e indicadores de impacto. [Acessar site](https://rayreis12.github.io/ReConecta/) · [Ver código](https://github.com/RaYrEiS12/ReConecta) · [Ver Canvas em PDF](https://github.com/RaYrEiS12/Portfolio/blob/main/Canvas_ReConecta.pdf) | HTML, CSS, JavaScript, Supabase e PostgreSQL |
 | [SARA](https://github.com/mardenmartins/projeto.s.a.r.a) | Projeto acadêmico em equipe para rastrear e consultar informações de produtos por QR Code. | HTML, CSS, JavaScript, Supabase e PostgreSQL |
 | **Topologia de rede para uma loja de conserto de celulares** | Planejamento da rede entre a recepção e o laboratório técnico. | Redes de computadores |
 | **API de Reservas de Salas** | Cadastro, consulta, alteração e exclusão de reservas, com dados em memória. | Java e Spring Boot |
-| **ReConecta** | Sistema web que acompanha eletrônicos usados da coleta à doação, venda ou reciclagem. Inclui login, acesso por ponto de coleta e indicadores de impacto. [Acessar site](https://rayreis12.github.io/ReConecta/) · [Ver código](https://github.com/RaYrEiS12/ReConecta) · [Ver Canvas em PDF](https://github.com/RaYrEiS12/Portfolio/blob/main/Canvas_ReConecta.pdf) | HTML, CSS, JavaScript, Supabase e PostgreSQL |
 
-### Projeto em destaque · SARA
+### Projeto em destaque · ReConecta
 
-Participei do desenvolvimento do **SARA — Sistema Automático de Reconhecimento de Autenticidade**, um projeto acadêmico em equipe. A proposta é permitir o cadastro de produtos e a consulta das informações por QR Code. [Ver o repositório do projeto](https://github.com/mardenmartins/projeto.s.a.r.a).
+O **ReConecta** nasceu de um Canvas de Modelo de Negócio Social e virou um sistema web que acompanha eletrônicos usados da coleta à doação, venda ou reciclagem. O painel reúne login, controle de acesso por ponto de coleta e indicadores de impacto. O projeto propõe um piloto em Samambaia Sul, DF.
+
+[Acessar o site](https://rayreis12.github.io/ReConecta/) · [Ver código](https://github.com/RaYrEiS12/ReConecta) · [Ver Canvas em PDF](https://github.com/RaYrEiS12/Portfolio/blob/main/Canvas_ReConecta.pdf)
 
 ## Atividade e contato
 
