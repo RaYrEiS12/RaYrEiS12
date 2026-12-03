@@ -26,7 +26,7 @@ Em redes, estudo **TCP/IP, DNS, DHCP e planejamento de topologias**.
 
 | Projeto | O que apresenta | Tecnologias |
 | --- | --- | --- |
-| **ReConecta** | Sistema web que acompanha eletrônicos usados da coleta à doação, venda ou reciclagem. Inclui login, acesso por ponto de coleta e indicadores de impacto. [Acessar site](https://rayreis12.github.io/ReConecta/) · [Ver código](https://github.com/RaYrEiS12/ReConecta) · [Ver Canvas em PDF](https://github.com/RaYrEiS12/Portfolio/blob/main/Canvas_ReConecta.pdf) | HTML, CSS, JavaScript, Supabase e PostgreSQL |
+| **[ReConecta](https://github.com/RaYrEiS12/ReConecta)** | Sistema web que acompanha eletrônicos usados da coleta à doação, venda ou reciclagem. Inclui login, acesso por ponto de coleta e indicadores de impacto. [Acessar site](https://rayreis12.github.io/ReConecta/) · [Ver código](https://github.com/RaYrEiS12/ReConecta) · [Ver Canvas em PDF](https://github.com/RaYrEiS12/Portfolio/blob/main/Canvas_ReConecta.pdf) | HTML, CSS, JavaScript, Supabase e PostgreSQL |
 | [SARA](https://github.com/mardenmartins/projeto.s.a.r.a) | Projeto acadêmico em equipe para rastrear e consultar informações de produtos por QR Code. | HTML, CSS, JavaScript, Supabase e PostgreSQL |
 | **Topologia de rede para uma loja de conserto de celulares** | Planejamento da rede entre a recepção e o laboratório técnico. | Redes de computadores |
 | **API de Reservas de Salas** | Cadastro, consulta, alteração e exclusão de reservas, com dados em memória. | Java e Spring Boot |
